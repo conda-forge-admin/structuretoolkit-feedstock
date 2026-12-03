@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: structuretoolkit
-  version: 0.1.0
+  version: "0.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/structuretoolkit-${{ version }}.tar.gz
-  sha256: 3e0e9b1d35ad78af6238b7402820b075c52cb620dcc3bb790f2ff2b0a95afd89
+  sha256: 63672385f8314309d990446a5928c7e2c45fd56dd0d3fe5a6b7fe9d743c8a5ad
 
 build:
   number: 0
